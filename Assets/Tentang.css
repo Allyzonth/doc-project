@@ -53,7 +53,7 @@ nav ul li a:hover {
 }
 
 body{
-  background-image: url(Assets/alatmedis.jpg);
+  background-image: url(alatmedis.jpg);
 }
 
 .container{
@@ -136,3 +136,59 @@ footer{
 .scroll-to-top i {
   font-size: 16px;
 }
+@media screen and (max-width: 768px) {
+  nav {
+    padding: 1rem;
+  }
+
+  nav header {
+    margin-left: -80px;
+    font-size: 28px;
+  }
+
+  .container {
+    width: 80%;
+  }
+
+  video {
+    height: 300px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  nav {
+    padding: 0.5rem;
+  }
+
+  nav header {
+    margin-left: -50px;
+    font-size: 24px;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .container h1 {
+    padding: 1rem;
+  }
+
+  video {
+    height: 200px;
+  }
+
+  .scroll-to-top {
+    width: 25px;
+    height: 25px;
+  }
+
+  .scroll-to-top i {
+    font-size: 12px;
+  }
+}
+

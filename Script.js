@@ -5,6 +5,7 @@ function scrollToTop() {
       behavior: "smooth"
     });
   }
+  
   // JavaScript for Slideshow
 let slideIndex = 0;
 showSlides();
@@ -20,4 +21,14 @@ function showSlides() {
   }
   slides[slideIndex - 1].style.display = "block";
   setTimeout(showSlides, 3000);
+}
+
+// JavaScript Pop UP Notification
+let popup = document.getElementById("popup")
+
+function openPopup(){
+  popup.classList.add("open-popup")
+}
+function closePopup(){
+  popup.classList.remove("open-popup")
 }

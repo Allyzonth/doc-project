@@ -7,7 +7,7 @@
     <title>Dokter Online</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
     <link rel="website icon" type="png" href="Assets/logodok.svg">
-    <link rel="stylesheet" href="Tentang.css" />
+    <link rel="stylesheet" href="Assets/Tentang.css" />
   </head>
   <body>
     <nav>
@@ -17,14 +17,17 @@
       <header>Dokter Online</header>
       <ul>
         <li>
-          <a href="index.html">Beranda</a>
+          <a href="index.php">Beranda</a>
         </li>
         <li>
-          <a href="Konsultasi.html">Konsultasi</a>
+          <a href="Konsultasi.php">Konsultasi</a>
         </li>
         <li>
-          <a href="Tentang.html">Tentang</a>
+          <a href="Tentang.php">Tentang</a>
         </li>
+        <li>
+        <a href="login_user.php">Log out</a>
+      </li>
       </ul>
     </nav>
     <main>
